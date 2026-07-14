@@ -1,1 +1,2 @@
-# InterCosmos_analytics
+# InterCosmos Dashboard
+
